@@ -277,8 +277,6 @@ const SONGS = [{"title": "Я тя лю", "artist": "rejiboy", "src": "song01.m4a
     frame.title = 'Новогоднее письмо';
     frame.allow = 'autoplay; encrypted-media';
     close.addEventListener('click', () => {
-      const music = document.getElementById('newYearMusic');
-      if (music) music.remove();
       overlay.remove();
     });
     overlay.append(close, frame);
