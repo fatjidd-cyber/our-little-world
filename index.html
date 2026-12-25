@@ -153,6 +153,7 @@ const SONGS = [{"title": "Я тя лю", "artist": "rejiboy", "src": "song01.m4a
   const now = document.getElementById('songNow');
   const dur = document.getElementById('songDur');
   let idx = -1;
+  window.playSitePlaylist = () => load(0, true);
 
   
   
@@ -252,5 +253,39 @@ const SONGS = [{"title": "Я тя лю", "artist": "rejiboy", "src": "song01.m4a
 })();
 </script>
 
+<style>
+#newYearOverlay{position:fixed;inset:0;z-index:99999;background:#142849}
+#newYearOverlay iframe{display:block;width:100%;height:100%;border:0}
+#closeNewYear{position:absolute;z-index:2;top:max(12px,env(safe-area-inset-top));right:14px;width:42px;height:42px;border:1px solid #ffffff88;border-radius:50%;background:#142849dd;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+</style>
+<script>
+(() => {
+  const link = document.querySelector('a[href="new-year.html"]');
+  if (!link) return;
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    if (typeof window.playSitePlaylist === 'function') window.playSitePlaylist();
+    if (document.getElementById('newYearOverlay')) return;
+    const overlay = document.createElement('div');
+    overlay.id = 'newYearOverlay';
+    const close = document.createElement('button');
+    close.id = 'closeNewYear';
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Закрыть');
+    close.textContent = '×';
+    const frame = document.createElement('iframe');
+    frame.src = 'new-year.html';
+    frame.title = 'Новогоднее письмо';
+    frame.allow = 'autoplay';
+    close.addEventListener('click', () => {
+      const audio = document.getElementById('musicAudio');
+      if (audio) audio.pause();
+      overlay.remove();
+    });
+    overlay.append(close, frame);
+    document.body.append(overlay);
+  });
+})();
+</script>
 
 </body></html>
