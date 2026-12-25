@@ -50,6 +50,9 @@
   }
 
   button.addEventListener('click', () => {
+    if (!player.src) {
+      player.src = 'https://www.youtube-nocookie.com/embed/J_QGZspO4gg?autoplay=1&playsinline=1&controls=0&loop=1&playlist=J_QGZspO4gg';
+    }
     const wrap = document.getElementById('letterWrap');
     wrap.hidden = false;
     wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
