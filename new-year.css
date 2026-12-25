@@ -31,4 +31,4 @@ footer{text-align:center;color:#f7edf5;font-family:Caveat,cursive;font-size:23px
 @media(max-width:520px){body{background-attachment:scroll;background-position:center top}.topbar{font-size:11px;padding:14px}.intro{min-height:60vh}.letter{border-radius:17px;padding:25px 20px}.letter p{font-size:14px;line-height:1.85}.letter-photo{max-height:280px;border-radius:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important}}
 
-#snowmanPlayer{position:fixed;width:1px;height:1px;left:-10px;bottom:0;border:0;opacity:0;pointer-events:none}
+.song-box{width:min(100%,340px);margin:22px auto 0;padding:12px;border:1px solid rgba(255,255,255,.35);border-radius:18px;background:rgba(12,28,54,.36);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.song-box p{margin:0 0 9px;color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em}.song-box iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:11px;background:rgba(0,0,0,.2)}
