@@ -45,13 +45,14 @@
   draw();
   window.addEventListener('resize', resize);
 
-  button.addEventListener('click', () => {
-    // Setting the official Sia player source in this tap lets mobile Safari start playback.
+  if (new URLSearchParams(window.location.search).get('play') === '1') {
     player.src = 'https://www.youtube-nocookie.com/embed/J_QGZspO4gg?autoplay=1&playsinline=1&controls=0&loop=1&playlist=J_QGZspO4gg';
+  }
+
+  button.addEventListener('click', () => {
     const wrap = document.getElementById('letterWrap');
     wrap.hidden = false;
     wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    button.disabled = true;
   });
 
   document.addEventListener('visibilitychange', () => {
