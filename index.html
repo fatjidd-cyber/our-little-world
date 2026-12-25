@@ -264,7 +264,16 @@ const SONGS = [{"title": "Я тя лю", "artist": "rejiboy", "src": "song01.m4a
   if (!link) return;
   link.addEventListener('click', (event) => {
     event.preventDefault();
-    if (typeof window.playSitePlaylist === 'function') window.playSitePlaylist();
+    if (!document.getElementById('newYearMusic')) {
+      const music = document.createElement('iframe');
+      music.id = 'newYearMusic';
+      music.src = 'https://www.youtube-nocookie.com/embed/gset79KMmt0?autoplay=1&playsinline=1&controls=0&rel=0&loop=1&playlist=gset79KMmt0';
+      music.allow = 'autoplay; encrypted-media';
+      music.title = ' ';
+      music.setAttribute('aria-hidden', 'true');
+      Object.assign(music.style, {position:'fixed',width:'1px',height:'1px',left:'-2px',bottom:'-2px',opacity:'0',pointerEvents:'none',border:'0'});
+      document.body.append(music);
+    }
     if (document.getElementById('newYearOverlay')) return;
     const overlay = document.createElement('div');
     overlay.id = 'newYearOverlay';
@@ -278,8 +287,8 @@ const SONGS = [{"title": "Я тя лю", "artist": "rejiboy", "src": "song01.m4a
     frame.title = 'Новогоднее письмо';
     frame.allow = 'autoplay';
     close.addEventListener('click', () => {
-      const audio = document.getElementById('musicAudio');
-      if (audio) audio.pause();
+      const music = document.getElementById('newYearMusic');
+      if (music) music.remove();
       overlay.remove();
     });
     overlay.append(close, frame);
