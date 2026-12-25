@@ -19,16 +19,9 @@
     raf=requestAnimationFrame(draw);
   }
   resize();draw();window.addEventListener('resize',resize);
-  const audio=document.getElementById('snowman');
-  async function startMusic(){
-    try{await audio.play();return true}catch(error){return false}
-  }
-  // Try immediately when the New Year page opens; browsers may restrict autoplay.
-  startMusic();
   document.getElementById('openLetter').addEventListener('click',()=>{
     const wrap=document.getElementById('letterWrap');
     wrap.hidden=false;
-    startMusic();
     wrap.scrollIntoView({behavior:'smooth',block:'start'});
   });
   document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(!raf)draw()});
