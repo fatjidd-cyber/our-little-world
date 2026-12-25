@@ -1,7 +1,7 @@
 (() => {
   const canvas = document.getElementById('snow');
   const ctx = canvas.getContext('2d');
-  const player = document.getElementById('snowmanPlayer');
+  const player = document.getElementById('snowmanAudio');
   const button = document.getElementById('openLetter');
   let flakes = [];
   let raf = 0;
@@ -45,14 +45,10 @@
   draw();
   window.addEventListener('resize', resize);
 
-  const snowmanUrl = 'https://www.youtube.com/embed/gset79KMmt0?autoplay=1&playsinline=1&controls=1&rel=0';
+  player.volume = 0.7;
 
-  if (new URLSearchParams(window.location.search).get('play') === '1') {
-    player.src = snowmanUrl;
-  }
-
-  button.addEventListener('click', () => {
-    player.src = snowmanUrl;
+  button.addEventListener('click', async () => {
+    try { await player.play(); } catch (error) {}
     const wrap = document.getElementById('letterWrap');
     wrap.hidden = false;
     wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
