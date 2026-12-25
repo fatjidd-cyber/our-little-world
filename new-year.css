@@ -32,3 +32,5 @@ footer{text-align:center;color:#f7edf5;font-family:Caveat,cursive;font-size:23px
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important}}
 
 .song-box{width:min(100%,340px);margin:22px auto 0;padding:12px;border:1px solid rgba(255,255,255,.35);border-radius:18px;background:rgba(12,28,54,.36);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.song-box p{margin:0 0 9px;color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em}.song-box iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:11px;background:rgba(0,0,0,.2)}
+
+.song-fallback{display:block;margin-top:9px;color:#fff;font-size:12px;text-decoration:underline;text-underline-offset:3px}
