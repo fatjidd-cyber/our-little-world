@@ -45,10 +45,14 @@
   draw();
   window.addEventListener('resize', resize);
 
-  const snowmanUrl = 'https://www.youtube-nocookie.com/embed/gset79KMmt0?autoplay=1&playsinline=1&controls=1&rel=0';
+  const snowmanUrl = 'https://www.youtube.com/embed/gset79KMmt0?autoplay=1&playsinline=1&controls=1&rel=0';
+
+  if (new URLSearchParams(window.location.search).get('play') === '1') {
+    player.src = snowmanUrl;
+  }
 
   button.addEventListener('click', () => {
-    if (!player.src) player.src = snowmanUrl;
+    player.src = snowmanUrl;
     const wrap = document.getElementById('letterWrap');
     wrap.hidden = false;
     wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
