@@ -45,14 +45,10 @@
   draw();
   window.addEventListener('resize', resize);
 
-  if (new URLSearchParams(window.location.search).get('play') === '1') {
-    player.src = 'https://www.youtube-nocookie.com/embed/J_QGZspO4gg?autoplay=1&mute=0&playsinline=1&controls=1&loop=1&playlist=J_QGZspO4gg';
-  }
+  const snowmanUrl = 'https://www.youtube-nocookie.com/embed/gset79KMmt0?autoplay=1&playsinline=1&controls=1&rel=0';
 
   button.addEventListener('click', () => {
-    if (!player.src) {
-      player.src = 'https://www.youtube-nocookie.com/embed/J_QGZspO4gg?autoplay=1&mute=0&playsinline=1&controls=1&loop=1&playlist=J_QGZspO4gg';
-    }
+    if (!player.src) player.src = snowmanUrl;
     const wrap = document.getElementById('letterWrap');
     wrap.hidden = false;
     wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
