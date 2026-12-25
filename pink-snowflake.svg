@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs><radialGradient id="p" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#fff7fc"/><stop offset=".55" stop-color="#ffc7e8"/><stop offset="1" stop-color="#f28acb"/></radialGradient><filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="url(#p)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)">
+<path d="M150 18V282M18 150H282M57 57L243 243M243 57L57 243"/>
+<path d="M150 18l-22 25m22-25 22 25M150 282l-22-25m22 25 22-25M18 150l25-22m-25 22 25 22M282 150l-25-22m25 22-25 22"/>
+<path d="M57 57l4 33m-4-33 33 4M243 243l-4-33m4 33-33-4M243 57l-33 4m33-4-4 33M57 243l33-4m-33 4 4-33"/>
+</g><path d="M150 184C127 167 105 149 105 128c0-17 20-27 35-14l10 9 10-9c15-13 35-3 35 14 0 21-22 39-45 56Z" fill="#fff7fc"/>
+</svg>
