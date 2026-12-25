@@ -18,7 +18,9 @@ h1 span{color:#f6d9df}
 .winter-gallery img{display:block;width:100%;height:clamp(190px,42vw,330px);object-fit:cover;border-radius:16px;border:1px solid rgba(255,255,255,.38);box-shadow:0 12px 36px rgba(0,0,0,.2)}
 .letter-wrap{margin:0 auto 28px;animation:appear .55s ease both}
 .letter{position:relative;padding:clamp(24px,5vw,48px);background:rgba(255,250,246,.96);color:#4e4650;border:1px solid rgba(255,255,255,.8);border-radius:5px;box-shadow:0 22px 70px rgba(0,0,0,.26);background-image:linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.82)),url('art_pink2.jpeg');background-size:cover;background-position:center}
-.letter-mark{text-align:center;color:#b56b82;font-size:27px}
+.letter-mark{text-align:center;margin:0 auto 8px}
+.letter-mark img{display:block;width:66px;height:66px;object-fit:contain;margin:0 auto;filter:drop-shadow(0 3px 8px rgba(232,116,184,.22))}
+.letter-heart{display:block;width:min(190px,55%);height:auto;max-height:160px;object-fit:contain;border-radius:18px;margin:-8px 0 24px;box-shadow:0 8px 24px rgba(180,92,137,.13)}
 .letter-date{text-align:center;color:#a07b86;font-size:12px;letter-spacing:.08em}
 .letter h2{font-family:Caveat,cursive;font-size:clamp(30px,6vw,43px);font-weight:600;color:#9e536d;margin:18px 0 22px}
 .letter p{font-size:15px;line-height:1.85;margin:0 0 17px}
