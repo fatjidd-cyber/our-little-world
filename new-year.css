@@ -15,13 +15,13 @@ h1 span{color:#f8d9eb}
 .open-letter{border:1px solid rgba(255,255,255,.72);background:rgba(255,255,255,.17);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:white;border-radius:999px;padding:15px 28px;font:700 15px Nunito,sans-serif;margin-top:20px;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.18);transition:transform .2s,background .2s}
 .open-letter:active{transform:scale(.97);background:rgba(255,255,255,.27)}
 .open-letter span{padding-left:10px;color:#ffd6e8;font-size:20px}
+.open-letter:disabled{cursor:default;opacity:.9}
 .letter-wrap{margin:0 auto 34px;animation:appear .65s ease both}
 .letter{position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,5vw,48px);background:rgba(255,250,250,.94);color:#514650;border:1px solid rgba(255,255,255,.9);border-radius:22px;box-shadow:0 22px 70px rgba(0,0,0,.3);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .letter:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(255,250,250,.78),rgba(255,250,250,.84)),url('new-year-bg.jpg') center/cover no-repeat;opacity:.9}
-.letter-mark{text-align:center;margin:0 auto 8px}
-.letter-mark img{display:block;width:78px;height:78px;object-fit:contain;margin:0 auto;filter:drop-shadow(0 4px 12px rgba(232,116,184,.32))}
+.letter-mark{text-align:center;margin:0 auto 8px;color:#f3a4d1;font-size:76px;line-height:1;filter:drop-shadow(0 5px 12px rgba(232,116,184,.38));text-shadow:0 0 18px rgba(255,188,225,.7)}
 .letter-date{text-align:center;color:#a07b86;font-size:12px;letter-spacing:.08em}
-.letter h2{font-family:Caveat,cursive;font-size:clamp(31px,6vw,45px);font-weight:600;color:#9e536d;margin:18px 0 18px}
+.letter h2{font-family:Caveat,cursive;font-size:clamp(31px,6vw,45px);font-weight:600;color:#9e536d;margin:18px 0}
 .letter-heart{display:block;width:min(190px,52%);height:auto;object-fit:contain;margin:0 auto 24px;mix-blend-mode:multiply;filter:drop-shadow(0 8px 16px rgba(180,92,137,.16))}
 .letter p{font-size:15px;line-height:1.9;margin:0 0 17px}
 .signature{text-align:right;font-family:Caveat,cursive;font-size:30px;color:#a45670;margin-top:20px}
