@@ -17,8 +17,8 @@ h1 span{color:#f8d9eb}
 .open-letter span{padding-left:10px;color:#ffd6e8;font-size:20px}
 .open-letter:disabled{cursor:default;opacity:.9}
 .letter-wrap{margin:0 auto 34px;animation:appear .65s ease both}
-.letter{position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,5vw,48px);background:linear-gradient(rgba(255,250,250,.62),rgba(255,250,250,.70)),url('IMG_3366.jpeg') center/cover no-repeat;color:#514650;border:1px solid rgba(255,255,255,.9);border-radius:22px;box-shadow:0 22px 70px rgba(0,0,0,.3);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.letter:before{content:none}
+.letter{position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,5vw,48px);background:url('pink_hearts.jpeg') center/cover no-repeat;color:#514650;border:1px solid rgba(255,255,255,.9);border-radius:22px;box-shadow:0 22px 70px rgba(0,0,0,.3);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.letter:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('IMG_3351.jpeg') center 35%/cover no-repeat;opacity:.20}
 .letter-mark{text-align:center;margin:0 auto 8px}.letter-mark img{display:block;width:82px;height:82px;object-fit:contain;margin:0 auto;filter:drop-shadow(0 5px 12px rgba(232,116,184,.38))}
 .letter-date{text-align:center;color:#a07b86;font-size:12px;letter-spacing:.08em}
 .letter h2{font-family:Caveat,cursive;font-size:clamp(31px,6vw,45px);font-weight:600;color:#9e536d;margin:18px 0}
