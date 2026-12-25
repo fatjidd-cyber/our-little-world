@@ -260,37 +260,39 @@ const SONGS = [{"title": "Я тя лю", "artist": "rejiboy", "src": "song01.m4a
 </style>
 <script>
 (() => {
-  const link = document.querySelector('a[href="new-year.html"]');
+  const link = document.querySelector('a[href^="new-year.html"]');
   if (!link) return;
+
   link.addEventListener('click', (event) => {
     event.preventDefault();
-    if (!document.getElementById('newYearMusic')) {
-      const music = document.createElement('iframe');
-      music.id = 'newYearMusic';
-      music.src = 'https://www.youtube-nocookie.com/embed/gset79KMmt0?autoplay=1&playsinline=1&controls=0&rel=0&loop=1&playlist=gset79KMmt0';
-      music.allow = 'autoplay; encrypted-media';
-      music.title = ' ';
-      music.setAttribute('aria-hidden', 'true');
-      Object.assign(music.style, {position:'fixed',width:'200px',height:'200px',left:'-220px',bottom:'-220px',opacity:'0',pointerEvents:'none',border:'0'});
-      document.body.append(music);
+
+    // Start the local playlist directly inside the user's tap gesture.
+    // This avoids Safari blocking YouTube iframe autoplay on iPhone.
+    if (typeof window.playSitePlaylist === 'function') {
+      window.playSitePlaylist();
     }
+
     if (document.getElementById('newYearOverlay')) return;
+
     const overlay = document.createElement('div');
     overlay.id = 'newYearOverlay';
+
     const close = document.createElement('button');
     close.id = 'closeNewYear';
     close.type = 'button';
     close.setAttribute('aria-label', 'Закрыть');
     close.textContent = '×';
+
     const frame = document.createElement('iframe');
     frame.src = 'new-year.html';
     frame.title = 'Новогоднее письмо';
-    frame.allow = 'autoplay';
+
     close.addEventListener('click', () => {
-      const music = document.getElementById('newYearMusic');
-      if (music) music.remove();
+      const audio = document.getElementById('musicAudio');
+      if (audio) audio.pause();
       overlay.remove();
     });
+
     overlay.append(close, frame);
     document.body.append(overlay);
   });
