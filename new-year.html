@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172c50">
+  <title>С Новым годом, Али ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="new-year.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <header class="topbar"><a href="index.html">← Наш маленький мир</a><span>25 декабря · для Али</span></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ещё одна наша глава</p>
+      <h1>С Новым годом,<br><span>мой любимый</span></h1>
+      <p class="intro-note">Пусть эта зима будет тёплой, даже если мы пока не рядом.</p>
+      <button class="open-letter" id="openLetter" type="button">Открыть письмо <span>♡</span></button>
+    </section>
+
+    <section class="letter-wrap" id="letterWrap" aria-label="Новогоднее письмо" hidden>
+      <article class="letter">
+        <div class="letter-mark">✳</div>
+        <p class="letter-date">25 декабря 2026</p>
+        <h2>Дорогой мой, любимый Али ❤️</h2>
+        <p>Спасибо тебе за то, что ты есть в моей жизни. Спасибо за этот прекрасный год, за все эмоции, моменты, воспоминания и за то счастье, которое ты мне подарил. Я безумно рада, что однажды встретила именно тебя, что судьба свела нас и что 2026 год я провела рядом с тобой. Ты стал одним из самых дорогих и важных людей в моей жизни, и я искренне благодарна за каждый момент, который у нас был.</p>
+        <p>Ты - самое лучшее, что произошло со мной в прошлом году, и я очень хочу, чтобы ты оставался самым лучшим, что происходит со мной и в этом году, в нашем СИК СЕВЕН году. И не только в этом, а во всех последующих годах. Я хочу встречать с тобой новые года, проводить с тобой праздники, переживать счастливые моменты, смеяться, строить планы и просто жить, зная, что рядом со мной именно ты.</p>
+        <p>Я желаю тебе в новом году здоровья, сил, спокойствия, исполнения всех твоих желаний и как можно больше поводов улыбаться. Пусть у тебя всё получается, пусть рядом будут хорошие люди, а впереди ждёт только самое лучшее.</p>
+        <p>Я очень сильно тебя люблю и надеюсь, что впереди у нас ещё сотни прекрасных воспоминаний, много совместных лет и счастливое будущее. Спасибо, что ты мой. С Новым годом, мой любимый! ❤️</p>
+        <div class="signature">Твоя ♡</div>
+      </article>
+    </section>
+
+    <section class="music-card">
+      <p class="eyebrow">наша зимняя песня</p>
+      <h2>Пусть играет Snowman</h2>
+      <p class="music-note">Музыка включается при входе на эту страницу. Если браузер не разрешит автозапуск, нажми на кнопку ниже.</p>
+      <audio id="snowman" src="snowman.m4a" preload="auto" loop></audio>
+      <button id="musicToggle" class="music-toggle" type="button" aria-label="Включить музыку"><span class="play-shape"></span><span id="musicLabel">Включить песню</span></button>
+    </section>
+
+    <footer>Сколько бы ни было снега между нами — я всё равно выбираю тебя. ♡</footer>
+  </main>
+  <script src="new-year.js"></script>
+</body>
+</html>
